@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Local vector stores / runtime data
+chroma_db/
+chroma_email_history_db/
+chroma_memory_db/
+output/
+
+# Desktop app (Tauri + Vite)
+desktop/node_modules/
+desktop/dist/
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

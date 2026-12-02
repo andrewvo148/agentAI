@@ -1,0 +1,37 @@
+{
+  "people": [
+    "Rita Skeeter",
+    "Tom Marvolo Riddle",
+    "Harry Potter",
+    "Neville Longbottom",
+    "Ginny Weasley",
+    "Kingsley Shacklebolt",
+    "Remus Lupin",
+    "Nymphadora Tonks",
+    "Fred Weasley",
+    "Severus Snape",
+    "Hermione Granger",
+    "Ronald Weasley"
+  ],
+  "organizations": [
+    "Hogwarts School of Witchcraft and Wizardry",
+    "Order of the Phoenix",
+    "Dumbledore's Army",
+    "Ministry of Magic"
+  ],
+  "places": [
+    "Hogwarts",
+    "Hogswade",
+    "Scotland",
+    "Great Hall",
+    "Whitehall",
+    "London",
+    "Azkaban"
+  ],
+  "dates": [
+    "Friday 2 May 1998"
+  ],
+  "amounts": [
+    "5 Knuts"
+  ]
+}

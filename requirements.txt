@@ -1,0 +1,24 @@
+openai
+chromadb
+pillow
+pytesseract
+openai-agents
+langchain-core
+geopy
+requests
+faster-whisper
+# faster-whisper 1.2.1 passes av.open(metadata_errors=...), which PyAV 19 removed.
+av<19
+fpdf2
+pypdf
+langchain-ollama
+langchain-text-splitters
+tiktoken
+langchain-community
+ddgs
+beautifulsoup4
+langchain-openai
+python-dotenv
+litellm
+fastapi
+uvicorn

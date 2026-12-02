@@ -1,0 +1,4 @@
+# Tauri 2.13 needs Rust 1.92+. Pinned here so the rest of the machine keeps its default toolchain.
+[toolchain]
+channel = "1.92.0"
+profile = "minimal"

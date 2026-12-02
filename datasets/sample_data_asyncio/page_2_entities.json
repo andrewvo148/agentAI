@@ -1,0 +1,32 @@
+{
+  "people": [
+    "Harry James Potter",
+    "Rubeus Hagrid",
+    "Albus Dumbledore",
+    "Griphook"
+  ],
+  "organizations": [
+    "GRINGOTTS WIZARDING BANK",
+    "Hogwarts",
+    "Ollivanders",
+    "Madam Malkin's Robes for All Occasions",
+    "Flourish and Blotts",
+    "Eeylops Owl Emporium"
+  ],
+  "places": [
+    "Diagon Alley",
+    "London"
+  ],
+  "dates": [
+    "31 July 1991"
+  ],
+  "amounts": [
+    "50 Galleons",
+    "120 Silver Sickles",
+    "300 Bronze Knuts",
+    "7 Galleons",
+    "12 Galleons",
+    "9 Galleons",
+    "10 Galleons"
+  ]
+}

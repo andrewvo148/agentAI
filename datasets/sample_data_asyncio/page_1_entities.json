@@ -1,0 +1,25 @@
+{
+  "people": [
+    "Albus Dumbledore",
+    "Mr H. Potter",
+    "Minerva McGonagall"
+  ],
+  "organizations": [
+    "Hogwarts School of Witchcraft and Wizardry",
+    "Order of Merlin"
+  ],
+  "places": [
+    "Little Whinging",
+    "Surrey",
+    "Platform Nine and Three-Quarters",
+    "King's Cross Station",
+    "London"
+  ],
+  "dates": [
+    "31 July 1991",
+    "1 September 1991"
+  ],
+  "amounts": [
+    "4 Privet Drive"
+  ]
+}
