@@ -1,5 +1,7 @@
 # agentAI
 
+![agentAI: an AI agent with long-term memory](docs/thumbnail.png)
+
 A small tool-calling AI agent built from scratch in Python, with long-term memory, permission-gated tools, and a desktop chat app. It runs fully local on [Ollama](https://ollama.com) by default and switches to OpenAI's `gpt-5-nano` when `OPENAI_API_KEY` is set.
 
 Many of the design ideas (memory, compaction, permissions, the auto-approve reviewer) are adapted from [OpenWorker](https://github.com/andrewyng/openworker).
